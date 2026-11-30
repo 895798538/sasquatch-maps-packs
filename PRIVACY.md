@@ -52,8 +52,8 @@ Your Trails sends no analytics, no advertising identifiers and no crash reports.
 ## What Your Trails shares
 Nothing with Your Trails' developer. Data goes to a third party only as described above: map-area requests to the public weather and
 imagery services, map-data requests to GitHub, and the texts you send to your own contacts. Photos you add to trail notes are copied into your
-phone's camera roll folder (DCIM/Trailhead) where your photo apps and any backup you turned on can see them; exports you make
-(GPX) are saved to Downloads/Trailhead where other apps can read them.
+phone's camera roll folder (DCIM/Your Trails) where your photo apps and any backup you turned on can see them; exports you make
+(GPX) are saved to Downloads/Your Trails where other apps can read them.
 
 ## Permissions, in plain words
 Location (while the app is on screen or running what you started); notifications (the recording line, alerts and the download's progress);
