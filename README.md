@@ -1,6 +1,6 @@
-# Trailhead map packs
+# Your Trails map packs
 
-Offline map packs for the Trailhead Android app: base map, trails and OHV routes, places, routing and contours for the
+Offline map packs for the Your Trails Android app: base map, trails and OHV routes, places, routing and contours for the
 lower 48 United States, nationwide and per state. The app reads `catalog.json` from the latest release and downloads
 only the packs the user picks. Large files are split into numbered parts.
 
