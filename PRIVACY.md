@@ -1,6 +1,6 @@
 # Your Trails privacy policy
 
-Effective: 2026-11-30. Published by: Your Trails. Privacy contact: trailheadhelp@gmail.com.
+Effective: 2026-11-30. Published by: Your Trails. Privacy contact: supportyourtrails@gmail.com.
 
 **Your Trails has no server, no account, no ads and no analytics, and sends nothing to its developer.** Everything you
 record, save or write (hikes, routes, trail notes, forecasts) is stored on your phone, for your use only. It is never uploaded.
@@ -54,6 +54,7 @@ Nothing with Your Trails' developer. Data goes to a third party only as describe
 imagery services, map-data requests to GitHub, and the texts you send to your own contacts. Photos you add to trail notes are copied into your
 phone's camera roll folder (DCIM/Your Trails) where your photo apps and any backup you turned on can see them; exports you make
 (GPX) are saved to Downloads/Your Trails where other apps can read them.
+"Back up all data" saves one file (your hikes, routes, notes, layers, emergency contacts and settings) in the place you choose with the phone's file picker; Your Trails does not send it or keep a copy, and "Restore from backup" reads a file you pick.
 
 ## Permissions, in plain words
 Location (while the app is on screen or running what you started); notifications (the recording line, alerts and the download's progress);
@@ -65,7 +66,7 @@ send text messages (only the emergency texts above); internet and network state 
 The Support Your Trails page connects to Google Play only while it is open, to show the tip amounts and take a tip you choose. Google Play takes the payment; Your Trails never sees your card and keeps no record of what you tipped. Your Trails itself sends nothing to its developer, but Google Play gives the developer a record of each tip (the amount and your country). Closing the page, or leaving the app, ends the connection.
 
 ## Suggestions by email
-Settings > Send a suggestion opens your own email app with a new message to trailheadhelp@gmail.com and the subject "Your Trails suggestion (version ...)". Your Trails does not send it: you read it, add what you like and send it yourself, or close it. If you send it, the developer receives your message and your email address, and your email provider handles it as any email. Your Trails adds nothing else to it: no position, no hikes, no device details.
+Settings > Send a suggestion opens your own email app with a new message to supportyourtrails@gmail.com and the subject "Your Trails suggestion (version ...)". Your Trails does not send it: you read it, add what you like and send it yourself, or close it. If you send it, the developer receives your message and your email address, and your email provider handles it as any email. Your Trails adds nothing else to it: no position, no hikes, no device details.
 
 ## Children
 Your Trails is not made for anyone under 18 and does not knowingly collect anything from children.
