@@ -37,13 +37,17 @@ check-in arrivals, running late, overdue). They go as ordinary text messages thr
 any text. Sasquatch Maps has no server in the middle, cannot read your texts, and sends nothing to anyone you did not choose.
 Sasquatch Maps is not a rescue service: nobody monitors it, it does not call emergency services for you, texts need cell signal, and a text may not be delivered.
 
-## When Sasquatch Maps uses the internet (only what you start or switch on)
+## When Sasquatch Maps uses the internet (only what you start or switch on, and a weekly map-update check)
+- **Map update check.** At most once a week, when you open the app, Sasquatch Maps asks the same GitHub repository for its list of
+  maps (about 2 MB, on Wi-Fi unless you allow mobile data) to see whether your map packs have updates. It sends nothing about you or
+  where you are, and downloads nothing until you tap Update. Turn it off in Settings (Check for map updates); the Check for map updates
+  button on the Map data page asks right away.
 - **Map data downloads.** When you tap Download or Resume on the Map data page, Sasquatch Maps asks the public releases of the
   Sasquatch Maps pack repository on GitHub (github.com/895798538/trailhead-packs; GitHub's own file servers deliver the files) for a list of
   maps and the files you chose. It sends no information about you or where you are: which areas you chose is worked out on the phone.
   GitHub, like any web host, sees the request's address as it would for any download. A download that was cut by a lost connection carries on by
   itself the next time you open the app. It uses Wi-Fi unless you allow mobile data. Every file is checked against its fingerprint before use.
-- **Weather and conditions, only when you use them.** Radar asks again every 10 minutes while its layer and the map are on screen (on unless you turn it off); while the map is on screen, the saved forecast, the Satellite photo and the Snow depth layers refresh by themselves only if you switch that on (every hour, 3 hours and 6 hours). Saving a forecast asks the US National Weather Service for the forecast and alerts for
+- **Weather and conditions, only when you use them.** Radar asks again every 10 minutes while its layer and the map are on screen (on unless you turn it off); while the map is on screen, the saved forecast, the Satellite photo and the Snow depth layers refresh by themselves only if you switch that on (every hour, 3 hours and 6 hours). Getting a forecast (Refresh forecast, or Forecast for this area) asks the US National Weather Service for the forecast and alerts for
   the area around your route or map, rounded to about 10 km. The Radar, Snow depth and Satellite photo layers ask NOAA, NASA or USGS for pictures of
   the map area on screen or of the area you chose. These requests name the app only, never you, but the area asked for can place the map, and so you
   if the map is centred on you. Nothing is fetched in the background.
